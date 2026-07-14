@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Local Claude Code session/tool-permission settings — machine-specific, not for publishing
+.claude/
+
+# Secrets / local credentials — must never be committed
+*.env
+proxmox-mcp-token.env
+*.token.env
+
+# Raw planning transcript — superseded by README.md, kept locally only
+proxmox-mcp.txt
+
+# Scratch output from python-script.py
+generated/
+
+# Python
+__pycache__/
+*.pyc
+
+# sheel script
+*.sh
