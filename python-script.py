@@ -1538,9 +1538,9 @@ output_dir = Path(__file__).resolve().parent
 output_dir.mkdir(parents=True, exist_ok=True)
 
 for filename, content in files.items():
-    target = output_dir / filename
-    target.write_text(content, encoding='utf-8')
-    if filename.endswith('.sh'):
-        target.chmod(0o755)
+        target = output_dir / filename
+        target.write_text(content, encoding='utf-8')
+        if filename.endswith('.sh'):
+                target.chmod(0o755)
 
 print(f"Created {len(files)} files in {output_dir}")
